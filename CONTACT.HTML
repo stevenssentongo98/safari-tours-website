@@ -1,0 +1,187 @@
+
+<html>
+<head>
+    <title>SAFARI & CITY TOURS CONTACT</title>
+
+    <style>
+        body {
+            background-image: url("contact.JPG");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            color: black;
+            font-family: Arial;
+        }
+
+        header {
+            background-color: #006633;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #00334d;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        marquee {
+            background-color: yellow;
+            color: black;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .content {
+            text-align: center;
+            padding: 40px;
+        }
+
+        form {
+            background-color: #006633;
+            color: white;
+            width: 50%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: yellow;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        footer {
+            background-color: #00334d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media screen and (max-width: 768px) {
+            form {
+                width: 90%;
+            }
+
+            nav a {
+                display: block;
+                padding: 8px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CONTACT SAFARI & CITY TOURS</h1>
+    <p>WE ARE READY TO SERVE YOU</p>
+</header>
+
+<nav><a href="INDEX.HTML">HOME</a>
+    <a href="DESTINATION.HTML">DESTINATIONS</a>
+    <a href="PACKAGES.HTML">PACKAGES</a>
+    <a href="CONTACT.HTML">CONTACT US</a>
+</nav>
+
+<marquee>
+    Contact Safari & City Tours for more information and bookings!
+</marquee>
+
+<div class="content">
+
+    <h2>CONTACT US TODAY</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+        <label>Full Name:</label>
+        <input type="text" id="name"
+        placeholder="Enter your name" required>
+
+        <label>Email Address:</label>
+        <input type="email" id="email"
+        placeholder="Enter your email" required>
+
+        <label>Choose Your Tour:</label>
+
+        <select id="tour" required>
+            <option value="">Select Tour</option>
+            <option>Kampala City Tour</option>
+            <option>Murchison Falls Safari</option>
+            <option>Lake Bunyonyi Tour</option>
+            <option>Queen Elizabeth Safari</option>
+            <option>Entebbe Beach Tour</option>
+        </select>
+
+        <label>Message:</label>
+
+        <textarea id="message" rows="5"
+        placeholder="Write your message here" required></textarea>
+
+        <button type="submit">SUBMIT MESSAGE</button>
+
+    </form>
+
+    <h2>OUR OFFICE LOCATION</h2>
+
+    <p>Safari & City Tours</p>
+    <p>Kijjabwemi-Masaka, Uganda</p>
+    <p>Phone: +256 705971033</p>
+    <p>Email: safaricitytours@gmail.com</p>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 SAFARI & CITY TOURS</p>
+</footer>
+
+<script>
+function sendMessage(event) {
+
+    event.preventDefault();
+
+    var name = document.getElementById("name").value;
+
+    alert("Thank you " + name +
+    "! Your message has been submitted successfully.");
+
+    document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>
+
